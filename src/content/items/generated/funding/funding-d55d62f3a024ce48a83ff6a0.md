@@ -14,5 +14,5 @@ summary: "有意应聘SKAO相关岗位的人员需登录官网招聘专栏申报
 why_it_matters: null
 tags: ["其他"]
 language: "zh-CN"
-briefing_ids: ["funding-2026-12-26"]
+briefing_ids: ["funding-2026-12-26", "funding-2026-12-27"]
 ---

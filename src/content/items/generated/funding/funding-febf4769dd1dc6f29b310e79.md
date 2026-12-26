@@ -14,5 +14,5 @@ summary: "符合条件的博士需按要求邮件提交材料，申请中国科�
 why_it_matters: null
 tags: ["申报指南"]
 language: "zh-CN"
-briefing_ids: ["funding-2026-12-26"]
+briefing_ids: ["funding-2026-12-26", "funding-2026-12-27"]
 ---
