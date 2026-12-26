@@ -9,11 +9,11 @@ source:
   external_id: "harness-hub/harness-leaderboard"
 authors: []
 source_published_at: null
-retrieved_at: "2026-12-26T03:46:28.972999+08:00"
+retrieved_at: "2026-12-27T03:45:25.712945+08:00"
 published_at: "2026-12-02T03:46:47.450933+08:00"
-summary: "面向AI代理/模型运行框架的基准排行榜，以容器化方式统一评测不同harness的性能。"
+summary: "以 Docker 化统一 harness 汇总模型/智能体评测结果，支持可复现的横向对比与排名展示。"
 why_it_matters: null
 tags: []
 language: "zh-CN"
-briefing_ids: ["code-2026-12-20", "code-2026-12-21", "code-2026-12-22", "code-2026-12-23", "code-2026-12-24", "code-2026-12-25", "code-2026-12-26"]
+briefing_ids: ["code-2026-12-21", "code-2026-12-22", "code-2026-12-23", "code-2026-12-24", "code-2026-12-25", "code-2026-12-26", "code-2026-12-27"]
 ---

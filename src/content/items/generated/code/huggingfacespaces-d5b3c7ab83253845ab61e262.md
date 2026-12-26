@@ -9,11 +9,11 @@ source:
   external_id: "Poij3012/Myspace"
 authors: []
 source_published_at: null
-retrieved_at: "2026-12-26T03:46:28.972999+08:00"
+retrieved_at: "2026-12-27T03:45:25.712945+08:00"
 published_at: "2026-12-20T03:45:28.681553+08:00"
-summary: "一个基于Gradio的Myspace互动演示应用，聚焦个性化空间搭建与可视化体验。"
+summary: "以 Gradio 构建的 Myspace 交互应用，提供轻量化的个人空间式内容展示与生成体验。"
 why_it_matters: null
 tags: []
 language: "zh-CN"
-briefing_ids: ["code-2026-12-20", "code-2026-12-21", "code-2026-12-22", "code-2026-12-23", "code-2026-12-24", "code-2026-12-25", "code-2026-12-26"]
+briefing_ids: ["code-2026-12-21", "code-2026-12-22", "code-2026-12-23", "code-2026-12-24", "code-2026-12-25", "code-2026-12-26", "code-2026-12-27"]
 ---

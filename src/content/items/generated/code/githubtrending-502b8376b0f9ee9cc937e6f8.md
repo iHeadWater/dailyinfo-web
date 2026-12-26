@@ -15,5 +15,5 @@ summary: "immich-app/immich — 高性能自托管照片与视频管理方案，
 why_it_matters: null
 tags: ["开源", "照片视频", "相册管理", "自托管"]
 language: "zh-CN"
-briefing_ids: ["code-2026-12-20", "code-2026-12-21"]
+briefing_ids: ["code-2026-12-21"]
 ---

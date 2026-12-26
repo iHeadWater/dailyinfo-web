@@ -15,5 +15,5 @@ summary: "antirez/ds4 — 面向 DeepSeek 4 Flash 与 PRO 的本地推理引擎�
 why_it_matters: null
 tags: ["CUDA", "DeepSeek", "Metal", "ROCm", "本地推理"]
 language: "zh-CN"
-briefing_ids: ["code-2026-12-20", "code-2026-12-21"]
+briefing_ids: ["code-2026-12-21"]
 ---

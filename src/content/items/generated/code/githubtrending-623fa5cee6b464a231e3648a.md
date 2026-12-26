@@ -15,5 +15,5 @@ summary: "sickn33/agentic-awesome-skills — 汇集 3800+ 可复用 AI agent 技
 why_it_matters: null
 tags: ["Agent技能库", "CLI", "MCP", "插件"]
 language: "zh-CN"
-briefing_ids: ["code-2026-12-20", "code-2026-12-21"]
+briefing_ids: ["code-2026-12-21"]
 ---

@@ -9,11 +9,11 @@ source:
   external_id: "Thysrael/Horizon"
 authors: []
 source_published_at: null
-retrieved_at: "2026-12-25T03:45:01.674486+08:00"
+retrieved_at: "2026-12-27T03:45:04.705658+08:00"
 published_at: "2026-11-05T03:45:55.673532+08:00"
-summary: "Thysrael/Horizon — 用 AI 构建的个人新闻雷达，每日生成中英文简报。"
+summary: "自建 AI 新闻雷达，自动抓取聚合信息并生成中英双语每日简报，打造专属个性化资讯流。"
 why_it_matters: null
-tags: []
+tags: ["AI", "双语简报", "新闻聚合"]
 language: "zh-CN"
-briefing_ids: ["code-2026-12-25"]
+briefing_ids: ["code-2026-12-25", "code-2026-12-27"]
 ---

@@ -15,5 +15,5 @@ summary: "realtime1-mini-thinker 是面向实时音频-文本交互的轻量多�
 why_it_matters: null
 tags: []
 language: "zh-CN"
-briefing_ids: ["code-2026-12-20", "code-2026-12-21"]
+briefing_ids: ["code-2026-12-21"]
 ---

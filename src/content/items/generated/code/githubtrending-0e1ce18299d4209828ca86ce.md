@@ -9,11 +9,11 @@ source:
   external_id: "google-gemini/demolab"
 authors: []
 source_published_at: null
-retrieved_at: "2026-12-26T03:46:10.268489+08:00"
+retrieved_at: "2026-12-27T03:45:04.705658+08:00"
 published_at: "2026-12-25T03:45:34.912420+08:00"
-summary: "Google Gemini 官方开源的技能、提示词与脚本集合，用于构建并复现 Gemini 模型演示。"
+summary: "汇集构建与复现 Gemini 模型演示所需的 Skills、提示词与脚本，便于快速还原官方 Demo。"
 why_it_matters: null
-tags: ["Demo", "Gemini", "Google", "Prompt"]
+tags: ["Demo", "Gemini", "提示词"]
 language: "zh-CN"
-briefing_ids: ["code-2026-12-25", "code-2026-12-26"]
+briefing_ids: ["code-2026-12-25", "code-2026-12-26", "code-2026-12-27"]
 ---

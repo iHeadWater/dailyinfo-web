@@ -9,11 +9,11 @@ source:
   external_id: "DSFFGFG456/fable-5-coding-and-debugging-traces"
 authors: []
 source_published_at: null
-retrieved_at: "2026-12-26T03:46:23.738725+08:00"
+retrieved_at: "2026-12-27T03:45:18.575656+08:00"
 published_at: "2026-12-17T03:45:29.064727+08:00"
-summary: "提供Fable-5编程与调试轨迹数据集，用于训练和评估模型定位缺陷、迭代修复代码的能力。"
+summary: "DSFFGFG456/fable-5-coding-and-debugging-traces — Fable-5 编程与调试轨迹数据集，收录代码编写和排错过程，用于训练与评估代码智能体。"
 why_it_matters: null
 tags: []
 language: "zh-CN"
-briefing_ids: ["code-2026-12-20", "code-2026-12-21", "code-2026-12-22", "code-2026-12-23", "code-2026-12-24", "code-2026-12-25", "code-2026-12-26"]
+briefing_ids: ["code-2026-12-21", "code-2026-12-22", "code-2026-12-23", "code-2026-12-24", "code-2026-12-25", "code-2026-12-26", "code-2026-12-27"]
 ---

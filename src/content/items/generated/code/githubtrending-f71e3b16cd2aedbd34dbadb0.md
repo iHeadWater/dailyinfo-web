@@ -9,11 +9,11 @@ source:
   external_id: "kalil0321/reverse-api-engineer"
 authors: []
 source_published_at: null
-retrieved_at: "2026-12-26T03:46:10.268489+08:00"
+retrieved_at: "2026-12-27T03:45:04.705658+08:00"
 published_at: "2026-12-23T03:45:47.219588+08:00"
-summary: "将任意网站逆向为带类型定义的 API 客户端，兼容 Claude Code、Codex、Cursor 与 OpenCode。"
+summary: "将任意网站逆向工程为带类型定义的 API 客户端，兼容 Claude Code、Codex、Cursor、OpenCode 等主流编码代理。"
 why_it_matters: null
-tags: ["AI 编程", "API 逆向", "代码生成"]
+tags: ["API逆向", "类型客户端", "编码代理"]
 language: "zh-CN"
-briefing_ids: ["code-2026-12-23", "code-2026-12-25", "code-2026-12-26"]
+briefing_ids: ["code-2026-12-23", "code-2026-12-25", "code-2026-12-26", "code-2026-12-27"]
 ---

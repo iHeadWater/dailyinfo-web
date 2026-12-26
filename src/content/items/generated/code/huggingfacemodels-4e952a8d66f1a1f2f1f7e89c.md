@@ -9,11 +9,11 @@ source:
   external_id: "ISTA-DASLab/Muse-Glimmer-1.5-30B-GSQ-RCO-GGUF"
 authors: []
 source_published_at: null
-retrieved_at: "2026-12-26T03:46:15.969272+08:00"
+retrieved_at: "2026-12-27T03:45:11.134357+08:00"
 published_at: "2026-12-24T03:45:32.099253+08:00"
-summary: "Muse-Glimmer 1.5 30B的GSQ-RCO GGUF量化版，面向压缩后仍保持多模态性能的本地部署。"
+summary: "面向Muse-Glimmer-1.5-30B的GSQ-RCO量化GGUF版本，以压缩量化提升多模态模型本地推理效率。"
 why_it_matters: null
 tags: []
 language: "zh-CN"
-briefing_ids: ["code-2026-12-24", "code-2026-12-25", "code-2026-12-26"]
+briefing_ids: ["code-2026-12-24", "code-2026-12-25", "code-2026-12-26", "code-2026-12-27"]
 ---

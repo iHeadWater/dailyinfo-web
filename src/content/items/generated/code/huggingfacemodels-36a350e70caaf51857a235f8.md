@@ -9,11 +9,11 @@ source:
   external_id: "Qwen/Qwen4-35B-A3B"
 authors: []
 source_published_at: null
-retrieved_at: "2026-12-26T03:46:15.969272+08:00"
+retrieved_at: "2026-12-27T03:45:11.134357+08:00"
 published_at: "2026-12-05T03:45:58.990836+08:00"
-summary: "Qwen4的35B总参数、3B激活稀疏多模态模型，以低成本实现高吞吐图文理解。"
+summary: "Qwen4 35B总参/3B激活的稀疏MoE多模态模型，兼顾图文理解效果与部署效率。"
 why_it_matters: null
 tags: []
 language: "zh-CN"
-briefing_ids: ["code-2026-12-20", "code-2026-12-21", "code-2026-12-22", "code-2026-12-23", "code-2026-12-24", "code-2026-12-25", "code-2026-12-26"]
+briefing_ids: ["code-2026-12-21", "code-2026-12-22", "code-2026-12-23", "code-2026-12-24", "code-2026-12-25", "code-2026-12-26", "code-2026-12-27"]
 ---
