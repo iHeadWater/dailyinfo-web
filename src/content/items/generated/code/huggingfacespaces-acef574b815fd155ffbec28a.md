@@ -9,11 +9,11 @@ source:
   external_id: "harness-hub/harness-leaderboard"
 authors: []
 source_published_at: null
-retrieved_at: "2026-12-27T03:45:25.712945+08:00"
+retrieved_at: "2026-12-28T03:45:20.686070+08:00"
 published_at: "2026-12-02T03:46:47.450933+08:00"
-summary: "以 Docker 化统一 harness 汇总模型/智能体评测结果，支持可复现的横向对比与排名展示。"
+summary: "Docker化的评测框架排行榜，用于横向对比不同Agent Harness/评测工具的效能与稳定性。"
 why_it_matters: null
-tags: []
+tags: ["Agent", "Docker", "评测框架"]
 language: "zh-CN"
-briefing_ids: ["code-2026-12-22", "code-2026-12-23", "code-2026-12-24", "code-2026-12-25", "code-2026-12-26", "code-2026-12-27"]
+briefing_ids: ["code-2026-12-22", "code-2026-12-23", "code-2026-12-24", "code-2026-12-25", "code-2026-12-26", "code-2026-12-27", "code-2026-12-28"]
 ---

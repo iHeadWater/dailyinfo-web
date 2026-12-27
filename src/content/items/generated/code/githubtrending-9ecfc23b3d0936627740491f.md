@@ -9,11 +9,11 @@ source:
   external_id: "opendatalab/MinerU"
 authors: []
 source_published_at: null
-retrieved_at: "2026-12-27T03:45:04.705658+08:00"
+retrieved_at: "2026-12-28T03:45:01.744059+08:00"
 published_at: "2026-12-27T03:45:33.559291+08:00"
-summary: "将 PDF、Office 等复杂文档高保真转换为 LLM 可直接使用的 Markdown/JSON，服务 Agentic 工作流的数据预处理。"
+summary: "将 PDF、Office 等复杂文档高保真转换为 LLM 可直接消费的 Markdown/JSON，支撑 Agentic 工作流。"
 why_it_matters: null
-tags: ["Agentic工作流", "Markdown", "文档解析"]
+tags: ["RAG", "文档解析"]
 language: "zh-CN"
-briefing_ids: ["code-2026-12-27"]
+briefing_ids: ["code-2026-12-27", "code-2026-12-28"]
 ---

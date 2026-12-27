@@ -9,11 +9,11 @@ source:
   external_id: "tencent/Hy4.1-flash"
 authors: []
 source_published_at: null
-retrieved_at: "2026-12-27T03:45:11.134357+08:00"
+retrieved_at: "2026-12-28T03:45:06.472455+08:00"
 published_at: "2026-12-25T03:45:34.912420+08:00"
-summary: "腾讯混元4.1 Flash多模态模型，主打快速图文理解与高性价比推理。"
+summary: "腾讯混元 Hy4.1-flash 多模态模型，强调快速图文理解与高效推理。"
 why_it_matters: null
 tags: []
 language: "zh-CN"
-briefing_ids: ["code-2026-12-25", "code-2026-12-26", "code-2026-12-27"]
+briefing_ids: ["code-2026-12-25", "code-2026-12-26", "code-2026-12-27", "code-2026-12-28"]
 ---

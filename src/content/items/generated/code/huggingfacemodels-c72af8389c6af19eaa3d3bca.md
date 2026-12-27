@@ -9,11 +9,11 @@ source:
   external_id: "FermionResearch/Neutrino-2"
 authors: []
 source_published_at: null
-retrieved_at: "2026-12-27T03:45:11.134357+08:00"
+retrieved_at: "2026-12-28T03:45:06.472455+08:00"
 published_at: "2026-12-26T03:46:34.691434+08:00"
-summary: "FermionResearch Neutrino-2文本生成模型，主打轻量高效推理与通用语言任务。"
+summary: "FermionResearch 的 Neutrino-2 文本生成模型，主打轻量高效与推理能力。"
 why_it_matters: null
 tags: []
 language: "zh-CN"
-briefing_ids: ["code-2026-12-26", "code-2026-12-27"]
+briefing_ids: ["code-2026-12-26", "code-2026-12-27", "code-2026-12-28"]
 ---

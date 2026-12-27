@@ -9,11 +9,11 @@ source:
   external_id: "neuphonic/neutts-mini-1"
 authors: []
 source_published_at: null
-retrieved_at: "2026-12-27T03:45:11.134357+08:00"
+retrieved_at: "2026-12-28T03:45:06.472455+08:00"
 published_at: "2026-12-27T03:45:33.559291+08:00"
-summary: "Neuphonic neutts-mini-1轻量文本转语音模型，聚焦低延迟、自然语音合成与边缘部署。"
+summary: "Neuphonic 的 neutts-mini-1 轻量语音合成模型，主打低延迟、自然音色的 TTS 部署。"
 why_it_matters: null
 tags: []
 language: "zh-CN"
-briefing_ids: ["code-2026-12-27"]
+briefing_ids: ["code-2026-12-27", "code-2026-12-28"]
 ---

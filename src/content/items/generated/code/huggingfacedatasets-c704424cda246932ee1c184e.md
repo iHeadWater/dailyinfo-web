@@ -9,11 +9,11 @@ source:
   external_id: "cyberplayground-bench/cyberplayground"
 authors: []
 source_published_at: null
-retrieved_at: "2026-12-27T03:45:18.575656+08:00"
+retrieved_at: "2026-12-28T03:45:14.120670+08:00"
 published_at: "2026-12-20T03:45:28.681553+08:00"
-summary: "cyberplayground-bench/cyberplayground — 网络安全评测游乐场，提供可复现的安全任务基准以评估模型与智能体的网络安全能力。"
+summary: "CyberPlayground网络安全基准，提供可交互攻防场景以评测智能体在真实网络任务中的表现。"
 why_it_matters: null
 tags: []
 language: "zh-CN"
-briefing_ids: ["code-2026-12-22", "code-2026-12-23", "code-2026-12-24", "code-2026-12-25", "code-2026-12-26", "code-2026-12-27"]
+briefing_ids: ["code-2026-12-22", "code-2026-12-23", "code-2026-12-24", "code-2026-12-25", "code-2026-12-26", "code-2026-12-27", "code-2026-12-28"]
 ---

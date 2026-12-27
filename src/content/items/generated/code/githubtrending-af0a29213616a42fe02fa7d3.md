@@ -9,11 +9,11 @@ source:
   external_id: "google/or-tools"
 authors: []
 source_published_at: null
-retrieved_at: "2026-12-27T03:45:04.705658+08:00"
+retrieved_at: "2026-12-28T03:45:01.744059+08:00"
 published_at: "2026-12-27T03:45:33.559291+08:00"
-summary: "Google 开源的运筹优化工具集，覆盖约束规划、线性与混合整数规划、车辆路径等求解器，广泛用于调度与优化场景。"
+summary: "Google 开源的运筹优化工具库，覆盖线性规划、约束求解、路径规划与调度等经典优化问题。"
 why_it_matters: null
-tags: ["C++", "约束规划", "运筹优化"]
+tags: ["C++", "运筹优化"]
 language: "zh-CN"
-briefing_ids: ["code-2026-12-27"]
+briefing_ids: ["code-2026-12-27", "code-2026-12-28"]
 ---

@@ -9,11 +9,11 @@ source:
   external_id: "mistralai/NemoChonk-Nano-95B-A7B-Preview"
 authors: []
 source_published_at: null
-retrieved_at: "2026-12-27T03:45:11.134357+08:00"
+retrieved_at: "2026-12-28T03:45:06.472455+08:00"
 published_at: "2026-12-18T03:45:25.305451+08:00"
-summary: "Mistral推出的95B总参/7B激活稀疏MoE预览模型，主打高容量与低推理成本的图文理解。"
+summary: "Mistral 预览版 95B 总参数/7B 激活的稀疏多模态模型，兼顾图文理解吞吐与推理效率。"
 why_it_matters: null
 tags: []
 language: "zh-CN"
-briefing_ids: ["code-2026-12-22", "code-2026-12-23", "code-2026-12-24", "code-2026-12-25", "code-2026-12-26", "code-2026-12-27"]
+briefing_ids: ["code-2026-12-22", "code-2026-12-23", "code-2026-12-24", "code-2026-12-25", "code-2026-12-26", "code-2026-12-27", "code-2026-12-28"]
 ---
