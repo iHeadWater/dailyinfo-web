@@ -15,5 +15,5 @@ summary: "让 AI 智能体共享知识的开放框架，可将知识打包为可
 why_it_matters: null
 tags: []
 language: "zh-CN"
-briefing_ids: ["code-2026-12-21", "code-2026-12-22"]
+briefing_ids: ["code-2026-12-22"]
 ---
