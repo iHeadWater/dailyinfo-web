@@ -15,5 +15,5 @@ summary: "基于 LibriVox 构建的角色语音数据集，支持 RPG 对话生�
 why_it_matters: null
 tags: []
 language: "zh-CN"
-briefing_ids: ["code-2026-12-22", "code-2026-12-23"]
+briefing_ids: ["code-2026-12-23"]
 ---

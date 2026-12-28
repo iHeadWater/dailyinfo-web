@@ -15,5 +15,5 @@ summary: "Meta开源的动作网格（ActionMesh）第二代模型的Gradio演�
 why_it_matters: null
 tags: ["3D动作", "Gradio", "生成模型"]
 language: "zh-CN"
-briefing_ids: ["code-2026-12-22", "code-2026-12-23", "code-2026-12-24", "code-2026-12-25", "code-2026-12-26", "code-2026-12-27", "code-2026-12-28"]
+briefing_ids: ["code-2026-12-23", "code-2026-12-24", "code-2026-12-25", "code-2026-12-26", "code-2026-12-27", "code-2026-12-28"]
 ---

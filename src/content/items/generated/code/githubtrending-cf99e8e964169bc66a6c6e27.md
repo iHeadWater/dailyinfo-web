@@ -15,5 +15,5 @@ summary: "Rust 编写的高性能编码智能体 harness，专为重负载多智
 why_it_matters: null
 tags: []
 language: "zh-CN"
-briefing_ids: ["code-2026-12-22", "code-2026-12-23", "code-2026-12-24"]
+briefing_ids: ["code-2026-12-23", "code-2026-12-24"]
 ---

@@ -15,5 +15,5 @@ summary: "面向设计师与开发者的 Agent Skills 合集，可在 Codex、Cl
 why_it_matters: null
 tags: []
 language: "zh-CN"
-briefing_ids: ["code-2026-12-22", "code-2026-12-23", "code-2026-12-24"]
+briefing_ids: ["code-2026-12-23", "code-2026-12-24"]
 ---

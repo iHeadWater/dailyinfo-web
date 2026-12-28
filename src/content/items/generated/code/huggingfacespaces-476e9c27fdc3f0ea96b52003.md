@@ -15,5 +15,5 @@ summary: "HuggingFace小模型训练手册，系统总结小参数量模型的�
 why_it_matters: null
 tags: ["可复现", "小模型", "训练手册"]
 language: "zh-CN"
-briefing_ids: ["code-2026-12-22", "code-2026-12-23", "code-2026-12-24", "code-2026-12-25", "code-2026-12-26", "code-2026-12-27", "code-2026-12-28"]
+briefing_ids: ["code-2026-12-23", "code-2026-12-24", "code-2026-12-25", "code-2026-12-26", "code-2026-12-27", "code-2026-12-28"]
 ---

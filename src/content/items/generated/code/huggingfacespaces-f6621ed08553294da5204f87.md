@@ -15,5 +15,5 @@ summary: "基于Wan 2.2 14B图生视频模型的定制LoRA演示，支持风格�
 why_it_matters: null
 tags: ["LoRA", "Wan2.2", "图生视频"]
 language: "zh-CN"
-briefing_ids: ["code-2026-12-22", "code-2026-12-23", "code-2026-12-24", "code-2026-12-25", "code-2026-12-26", "code-2026-12-27", "code-2026-12-28"]
+briefing_ids: ["code-2026-12-23", "code-2026-12-24", "code-2026-12-25", "code-2026-12-26", "code-2026-12-27", "code-2026-12-28"]
 ---

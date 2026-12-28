@@ -15,5 +15,5 @@ summary: "港大 HKUDS 打造的个性化交易智能体 Vibe-Trading，用自�
 why_it_matters: null
 tags: []
 language: "zh-CN"
-briefing_ids: ["code-2026-12-22", "code-2026-12-23", "code-2026-12-24"]
+briefing_ids: ["code-2026-12-23", "code-2026-12-24"]
 ---

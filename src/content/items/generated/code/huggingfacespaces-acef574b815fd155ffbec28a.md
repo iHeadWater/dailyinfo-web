@@ -15,5 +15,5 @@ summary: "Docker化的评测框架排行榜，用于横向对比不同Agent Harn
 why_it_matters: null
 tags: ["Agent", "Docker", "评测框架"]
 language: "zh-CN"
-briefing_ids: ["code-2026-12-22", "code-2026-12-23", "code-2026-12-24", "code-2026-12-25", "code-2026-12-26", "code-2026-12-27", "code-2026-12-28"]
+briefing_ids: ["code-2026-12-23", "code-2026-12-24", "code-2026-12-25", "code-2026-12-26", "code-2026-12-27", "code-2026-12-28"]
 ---
