@@ -9,11 +9,11 @@ source:
   external_id: "inclusionAI/Ling-3.3-flash"
 authors: []
 source_published_at: null
-retrieved_at: "2026-12-28T03:45:06.472455+08:00"
+retrieved_at: "2026-12-29T03:45:08.201808+08:00"
 published_at: "2026-12-27T03:45:33.559291+08:00"
-summary: "蚂蚁 inclusionAI 的 Ling-3.3-flash 多模态模型，主打低延迟图文理解与轻量部署。"
+summary: "Ling-3.3-flash 是 inclusionAI 的 Flash 多模态模型，强调高效图文推理与低资源部署。"
 why_it_matters: null
 tags: []
 language: "zh-CN"
-briefing_ids: ["code-2026-12-27", "code-2026-12-28"]
+briefing_ids: ["code-2026-12-27", "code-2026-12-28", "code-2026-12-29"]
 ---

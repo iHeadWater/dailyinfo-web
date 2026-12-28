@@ -9,11 +9,11 @@ source:
   external_id: "uchicagobooth/SWE-Decision"
 authors: []
 source_published_at: null
-retrieved_at: "2026-12-28T03:45:14.120670+08:00"
+retrieved_at: "2026-12-29T03:45:16.991672+08:00"
 published_at: "2026-12-24T03:45:32.099253+08:00"
-summary: "SWE-Decision软件工程决策基准，评估模型在工程权衡、方案选择与决策中的能力。"
+summary: "SWE-Decision — 面向软件工程决策任务的评测集，衡量模型在真实开发情境中的方案选择与判断能力。"
 why_it_matters: null
 tags: []
 language: "zh-CN"
-briefing_ids: ["code-2026-12-24", "code-2026-12-25", "code-2026-12-26", "code-2026-12-27", "code-2026-12-28"]
+briefing_ids: ["code-2026-12-24", "code-2026-12-25", "code-2026-12-26", "code-2026-12-27", "code-2026-12-28", "code-2026-12-29"]
 ---

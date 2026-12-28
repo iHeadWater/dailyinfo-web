@@ -9,11 +9,11 @@ source:
   external_id: "hugging-apps/bfs-best-face-swap"
 authors: []
 source_published_at: null
-retrieved_at: "2026-12-28T03:45:20.686070+08:00"
+retrieved_at: "2026-12-29T03:45:21.933407+08:00"
 published_at: "2026-10-08T03:46:20.241478+08:00"
-summary: "高热度人脸换脸Gradio应用，主打简便操作与高质量换脸效果。"
+summary: "主打高保真效果的一键人脸替换 Gradio 应用，强调自然融合与身份一致性。"
 why_it_matters: null
-tags: ["Gradio", "人脸换脸", "图像生成"]
+tags: []
 language: "zh-CN"
-briefing_ids: ["code-2026-12-23", "code-2026-12-24", "code-2026-12-25", "code-2026-12-26", "code-2026-12-27", "code-2026-12-28"]
+briefing_ids: ["code-2026-12-23", "code-2026-12-24", "code-2026-12-25", "code-2026-12-26", "code-2026-12-27", "code-2026-12-28", "code-2026-12-29"]
 ---

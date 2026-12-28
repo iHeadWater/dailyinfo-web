@@ -9,11 +9,11 @@ source:
   external_id: "PGausL/Qwen-Image-Edit-Rapid-AIO-Loras-Experimental"
 authors: []
 source_published_at: null
-retrieved_at: "2026-12-28T03:45:20.686070+08:00"
+retrieved_at: "2026-12-29T03:45:21.933407+08:00"
 published_at: "2026-12-27T03:45:33.559291+08:00"
-summary: "面向Qwen-Image-Edit的一体化LoRA实验合集，集成多种图像编辑风格供快速试用。"
+summary: "集成多种实验性 LoRA 的 Qwen-Image-Edit 一体化快速图像编辑应用，支持多风格即时切换。"
 why_it_matters: null
-tags: ["LoRA", "Qwen", "图像编辑"]
+tags: []
 language: "zh-CN"
-briefing_ids: ["code-2026-12-27", "code-2026-12-28"]
+briefing_ids: ["code-2026-12-27", "code-2026-12-28", "code-2026-12-29"]
 ---

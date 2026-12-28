@@ -9,11 +9,11 @@ source:
   external_id: "sergebulaev/linkedin-skills"
 authors: []
 source_published_at: null
-retrieved_at: "2026-12-28T03:45:01.744059+08:00"
+retrieved_at: "2026-12-29T03:45:02.958718+08:00"
 published_at: "2026-12-27T03:45:33.559291+08:00"
-summary: "12 个 Claude Code/Codex 技能，可在终端内完成拟人化 LinkedIn 帖子撰写、评论打磨、信息流分析与发布节奏规划。"
+summary: "**sergebulaev/linkedin-skills** — 12 个 Claude Code 与 Codex 技能，在终端完成 LinkedIn 文案撰写、评论互动、信息流分析与发布节奏规划。"
 why_it_matters: null
-tags: ["Claude Skills", "内容工程"]
+tags: []
 language: "zh-CN"
-briefing_ids: ["code-2026-12-27", "code-2026-12-28"]
+briefing_ids: ["code-2026-12-27", "code-2026-12-28", "code-2026-12-29"]
 ---

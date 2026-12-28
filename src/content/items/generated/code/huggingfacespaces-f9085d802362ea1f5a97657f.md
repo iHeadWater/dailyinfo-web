@@ -9,11 +9,11 @@ source:
   external_id: "facebook/ActionMeshV2"
 authors: []
 source_published_at: null
-retrieved_at: "2026-12-28T03:45:20.686070+08:00"
+retrieved_at: "2026-12-29T03:45:21.933407+08:00"
 published_at: "2026-12-22T03:45:35.769319+08:00"
-summary: "Meta开源的动作网格（ActionMesh）第二代模型的Gradio演示，聚焦三维动作生成与网格化表达。"
+summary: "Meta 的 ActionMeshV2 三维生成演示，统一几何建模与运动生成，输出带动作的可动画网格。"
 why_it_matters: null
-tags: ["3D动作", "Gradio", "生成模型"]
+tags: []
 language: "zh-CN"
-briefing_ids: ["code-2026-12-23", "code-2026-12-24", "code-2026-12-25", "code-2026-12-26", "code-2026-12-27", "code-2026-12-28"]
+briefing_ids: ["code-2026-12-23", "code-2026-12-24", "code-2026-12-25", "code-2026-12-26", "code-2026-12-27", "code-2026-12-28", "code-2026-12-29"]
 ---
