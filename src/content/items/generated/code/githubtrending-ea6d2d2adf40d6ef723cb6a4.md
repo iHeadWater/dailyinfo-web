@@ -15,5 +15,5 @@ summary: "UI 动效智能体 transitions.dev，内置 43 种以上精制过渡�
 why_it_matters: null
 tags: []
 language: "zh-CN"
-briefing_ids: ["code-2026-12-23", "code-2026-12-24"]
+briefing_ids: ["code-2026-12-24"]
 ---

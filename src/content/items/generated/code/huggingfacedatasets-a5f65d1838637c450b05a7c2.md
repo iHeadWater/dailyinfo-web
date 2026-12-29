@@ -15,5 +15,5 @@ summary: "NVIDIA SimReady 资产库 — 提供物理属性准确、可直接用�
 why_it_matters: null
 tags: []
 language: "zh-CN"
-briefing_ids: ["code-2026-12-23", "code-2026-12-24", "code-2026-12-25", "code-2026-12-26", "code-2026-12-27", "code-2026-12-28", "code-2026-12-29"]
+briefing_ids: ["code-2026-12-24", "code-2026-12-25", "code-2026-12-26", "code-2026-12-27", "code-2026-12-28", "code-2026-12-29"]
 ---

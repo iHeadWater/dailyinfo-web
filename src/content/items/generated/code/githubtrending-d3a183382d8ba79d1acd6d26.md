@@ -15,5 +15,5 @@ summary: "OpenHack 是面向安全测试的开源渗透测试 harness，把 AI �
 why_it_matters: null
 tags: []
 language: "zh-CN"
-briefing_ids: ["code-2026-12-23", "code-2026-12-24"]
+briefing_ids: ["code-2026-12-24"]
 ---

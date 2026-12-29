@@ -15,5 +15,5 @@ summary: "GeneralReasoning 的 Relic-Y2K-20B-Chat 文本对话模型面向通用
 why_it_matters: null
 tags: []
 language: "zh-CN"
-briefing_ids: ["code-2026-12-23", "code-2026-12-24", "code-2026-12-25"]
+briefing_ids: ["code-2026-12-24", "code-2026-12-25"]
 ---

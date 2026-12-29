@@ -15,5 +15,5 @@ summary: "ACE-Music/ACE-Music-V1-Flash — 面向音乐生成的 ACE-Music V1 Fl
 why_it_matters: null
 tags: []
 language: "zh-CN"
-briefing_ids: ["code-2026-12-23", "code-2026-12-24"]
+briefing_ids: ["code-2026-12-24"]
 ---

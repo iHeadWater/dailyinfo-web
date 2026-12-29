@@ -15,5 +15,5 @@ summary: "NVIDIA 开源的大模型漏洞扫描器 garak，通过自动化探测
 why_it_matters: null
 tags: []
 language: "zh-CN"
-briefing_ids: ["code-2026-12-23", "code-2026-12-24"]
+briefing_ids: ["code-2026-12-24"]
 ---

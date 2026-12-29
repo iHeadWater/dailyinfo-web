@@ -15,5 +15,5 @@ summary: "下一代前端构建工具 Vite，以原生 ESM 与极速冷启动和
 why_it_matters: null
 tags: []
 language: "zh-CN"
-briefing_ids: ["code-2026-12-23", "code-2026-12-24"]
+briefing_ids: ["code-2026-12-24"]
 ---
