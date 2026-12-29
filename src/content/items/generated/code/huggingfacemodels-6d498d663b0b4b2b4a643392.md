@@ -9,11 +9,11 @@ source:
   external_id: "Lightricks/LTX-2.5"
 authors: []
 source_published_at: null
-retrieved_at: "2026-12-29T03:45:08.201808+08:00"
+retrieved_at: "2026-12-30T03:46:20.680306+08:00"
 published_at: "2026-10-01T08:19:18.900600+08:00"
-summary: "LTX-2.5 是 Lightricks 的新一代图生视频模型，突出高保真运动生成与时序一致性。"
+summary: "Lightricks 新一代图生视频模型 LTX-2.5，主打高保真视频生成与高效推理，下载量已突破 380 万。"
 why_it_matters: null
 tags: []
 language: "zh-CN"
-briefing_ids: ["code-2026-12-24", "code-2026-12-25", "code-2026-12-26", "code-2026-12-27", "code-2026-12-28", "code-2026-12-29"]
+briefing_ids: ["code-2026-12-24", "code-2026-12-25", "code-2026-12-26", "code-2026-12-27", "code-2026-12-28", "code-2026-12-29", "code-2026-12-30"]
 ---

@@ -9,11 +9,11 @@ source:
   external_id: "harness-hub/UltraTerminal"
 authors: []
 source_published_at: null
-retrieved_at: "2026-12-29T03:45:16.991672+08:00"
+retrieved_at: "2026-12-30T03:46:26.659988+08:00"
 published_at: "2026-12-02T03:46:47.450933+08:00"
-summary: "UltraTerminal — 高性能终端交互与任务执行环境，为智能体提供可复现的命令行操作和工具调用测试平台。"
+summary: "面向终端环境的智能体任务与评测框架，提供高保真命令行场景以检验模型在真实终端操作中的规划与执行能力。"
 why_it_matters: null
 tags: []
 language: "zh-CN"
-briefing_ids: ["code-2026-12-24", "code-2026-12-25", "code-2026-12-26", "code-2026-12-27", "code-2026-12-28", "code-2026-12-29"]
+briefing_ids: ["code-2026-12-24", "code-2026-12-25", "code-2026-12-26", "code-2026-12-27", "code-2026-12-28", "code-2026-12-29", "code-2026-12-30"]
 ---

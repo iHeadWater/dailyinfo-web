@@ -9,11 +9,11 @@ source:
   external_id: "nvidia/NVIDIA-Nemotron-Labs-Dory2.0-4B-GGUF"
 authors: []
 source_published_at: null
-retrieved_at: "2026-12-29T03:45:08.201808+08:00"
+retrieved_at: "2026-12-30T03:46:20.680306+08:00"
 published_at: "2026-12-26T03:46:34.691434+08:00"
-summary: "NVIDIA Dory2.0-4B-GGUF 是 4B 级 GGUF 文本模型，面向本地低显存高效推理。"
+summary: "NVIDIA Nemotron Labs 的 4B 参数 Dory 2.0 GGUF 量化版，便于在本地、CPU 和边缘设备上部署。"
 why_it_matters: null
 tags: []
 language: "zh-CN"
-briefing_ids: ["code-2026-12-26", "code-2026-12-27", "code-2026-12-28", "code-2026-12-29"]
+briefing_ids: ["code-2026-12-26", "code-2026-12-27", "code-2026-12-28", "code-2026-12-29", "code-2026-12-30"]
 ---
