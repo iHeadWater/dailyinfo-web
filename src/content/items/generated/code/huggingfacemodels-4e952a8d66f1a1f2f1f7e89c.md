@@ -15,5 +15,5 @@ summary: "ISTA-DASLab 采用 GSQ-RCO 量化技术打造的 Muse-Glimmer 1.5 30B 
 why_it_matters: null
 tags: []
 language: "zh-CN"
-briefing_ids: ["code-2026-12-24", "code-2026-12-25", "code-2026-12-26", "code-2026-12-27", "code-2026-12-28", "code-2026-12-29", "code-2026-12-30"]
+briefing_ids: ["code-2026-12-25", "code-2026-12-26", "code-2026-12-27", "code-2026-12-28", "code-2026-12-29", "code-2026-12-30"]
 ---

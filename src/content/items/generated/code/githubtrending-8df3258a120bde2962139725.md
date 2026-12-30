@@ -15,5 +15,5 @@ summary: "fastrepl/anarlog — 开源本地优先的私密会议 AI 记事本，
 why_it_matters: null
 tags: []
 language: "zh-CN"
-briefing_ids: ["code-2026-12-24", "code-2026-12-25"]
+briefing_ids: ["code-2026-12-25"]
 ---

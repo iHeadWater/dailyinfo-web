@@ -15,5 +15,5 @@ summary: "earendil-works/pi — 集成统一 LLM API、Agent 循环、TUI 与编
 why_it_matters: null
 tags: []
 language: "zh-CN"
-briefing_ids: ["code-2026-12-24", "code-2026-12-25"]
+briefing_ids: ["code-2026-12-25"]
 ---

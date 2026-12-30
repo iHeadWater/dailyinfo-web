@@ -15,5 +15,5 @@ summary: "面向多平台专业 UI/UX 构建的 AI 设计智能 Skill，为界�
 why_it_matters: null
 tags: ["AI Skill", "UI/UX", "设计智能"]
 language: "zh-CN"
-briefing_ids: ["code-2026-12-24", "code-2026-12-25", "code-2026-12-26", "code-2026-12-27"]
+briefing_ids: ["code-2026-12-25", "code-2026-12-26", "code-2026-12-27"]
 ---

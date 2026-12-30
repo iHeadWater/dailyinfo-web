@@ -15,5 +15,5 @@ summary: "发布面向AI安全评估的Artex-Mizan链式威胁样本，用于检
 why_it_matters: null
 tags: []
 language: "zh-CN"
-briefing_ids: ["code-2026-12-24", "code-2026-12-25", "code-2026-12-26"]
+briefing_ids: ["code-2026-12-25", "code-2026-12-26"]
 ---
