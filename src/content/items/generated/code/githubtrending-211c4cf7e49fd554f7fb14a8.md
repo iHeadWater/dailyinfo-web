@@ -9,11 +9,11 @@ source:
   external_id: "NousResearch/hermes-agent"
 authors: []
 source_published_at: null
-retrieved_at: "2026-12-30T03:46:15.568243+08:00"
+retrieved_at: "2026-12-31T03:45:44.718339+08:00"
 published_at: "2026-12-11T03:45:30.007635+08:00"
-summary: "NousResearch推出的可随用户共同成长的智能体项目。"
+summary: "Nous Research 推出的可随用户持续成长的通用智能体项目。"
 why_it_matters: null
-tags: ["AI Agent", "NousResearch"]
+tags: []
 language: "zh-CN"
-briefing_ids: ["code-2026-12-30"]
+briefing_ids: ["code-2026-12-30", "code-2026-12-31"]
 ---

@@ -9,11 +9,11 @@ source:
   external_id: "thisnick/agent-wechat"
 authors: []
 source_published_at: null
-retrieved_at: "2026-12-30T03:46:15.568243+08:00"
+retrieved_at: "2026-12-31T03:45:44.718339+08:00"
 published_at: "2026-12-29T03:45:27.106017+08:00"
-summary: "用Rust实现的开源微信桌面客户端替代方案，同时提供CLI、API与AI Agent接入能力。"
+summary: "微信场景的 Agent 项目，目前已暂停更新并仅保留公告入口。"
 why_it_matters: null
-tags: ["AI Agent", "Rust", "微信客户端"]
+tags: []
 language: "zh-CN"
-briefing_ids: ["code-2026-12-29", "code-2026-12-30"]
+briefing_ids: ["code-2026-12-29", "code-2026-12-30", "code-2026-12-31"]
 ---

@@ -9,11 +9,11 @@ source:
   external_id: "neuphonic/neutts-mini-1"
 authors: []
 source_published_at: null
-retrieved_at: "2026-12-30T03:46:32.534823+08:00"
+retrieved_at: "2026-12-31T03:46:01.613684+08:00"
 published_at: "2026-12-29T03:45:27.106017+08:00"
-summary: "Neuphonic 轻量级语音合成模型 Neutts-mini-1 的 Gradio 演示，提供快速文本转语音体验。"
+summary: "Neuphonic 的轻量级 TTS 模型演示，聚焦低资源占用下的语音合成效果。"
 why_it_matters: null
 tags: []
 language: "zh-CN"
-briefing_ids: ["code-2026-12-29", "code-2026-12-30"]
+briefing_ids: ["code-2026-12-29", "code-2026-12-30", "code-2026-12-31"]
 ---

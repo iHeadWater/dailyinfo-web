@@ -9,11 +9,11 @@ source:
   external_id: "maurienne-ai/annas_archive_index_2026-02-08_parquet"
 authors: []
 source_published_at: null
-retrieved_at: "2026-12-30T03:46:26.659988+08:00"
+retrieved_at: "2026-12-31T03:45:56.300561+08:00"
 published_at: "2026-12-23T03:45:47.219588+08:00"
-summary: "Anna's Archive 2026-02-08 索引的 Parquet 版本，便于对海量图书与文献元数据进行大规模检索、统计和离线分析。"
+summary: "将 Anna's Archive 全量索引以 Parquet 列式格式发布，支持海量书目数据的高效检索与离线分析。"
 why_it_matters: null
 tags: []
 language: "zh-CN"
-briefing_ids: ["code-2026-12-25", "code-2026-12-26", "code-2026-12-27", "code-2026-12-28", "code-2026-12-29", "code-2026-12-30"]
+briefing_ids: ["code-2026-12-25", "code-2026-12-26", "code-2026-12-27", "code-2026-12-28", "code-2026-12-29", "code-2026-12-30", "code-2026-12-31"]
 ---

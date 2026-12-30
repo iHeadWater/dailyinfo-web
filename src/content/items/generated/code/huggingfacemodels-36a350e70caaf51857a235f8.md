@@ -9,11 +9,11 @@ source:
   external_id: "Qwen/Qwen4-35B-A3B"
 authors: []
 source_published_at: null
-retrieved_at: "2026-12-30T03:46:20.680306+08:00"
+retrieved_at: "2026-12-31T03:45:50.031115+08:00"
 published_at: "2026-12-05T03:45:58.990836+08:00"
-summary: "通义千问第四代 35B 总参、3B 激活的稀疏 MoE 多模态模型，以大参数量换取低激活成本和高性价比推理。"
+summary: "Qwen4 的 35B 总参数、3B 激活 MoE 多模态模型，以稀疏激活实现高性价比图文理解，是本期热度最高的主力基座之一。"
 why_it_matters: null
 tags: []
 language: "zh-CN"
-briefing_ids: ["code-2026-12-25", "code-2026-12-26", "code-2026-12-27", "code-2026-12-28", "code-2026-12-29", "code-2026-12-30"]
+briefing_ids: ["code-2026-12-25", "code-2026-12-26", "code-2026-12-27", "code-2026-12-28", "code-2026-12-29", "code-2026-12-30", "code-2026-12-31"]
 ---
