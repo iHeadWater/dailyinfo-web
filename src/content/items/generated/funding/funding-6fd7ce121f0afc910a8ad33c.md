@@ -14,5 +14,5 @@ summary: "项目负责人需按要求完成结题/成果报告撰写、经费决
 why_it_matters: null
 tags: ["其他"]
 language: "zh-CN"
-briefing_ids: ["funding-2026-12-30"]
+briefing_ids: ["funding-2026-12-30", "funding-2026-12-31"]
 ---
