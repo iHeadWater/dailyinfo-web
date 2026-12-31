@@ -9,11 +9,11 @@ source:
   external_id: "WaltonFuture/Riemann-8K-SFT"
 authors: []
 source_published_at: null
-retrieved_at: "2026-12-31T03:45:56.300561+08:00"
+retrieved_at: "2027-01-01T03:45:15.083287+08:00"
 published_at: "2026-12-29T03:45:27.106017+08:00"
-summary: "8K 条高质量数学推理 SFT 数据，针对高难度证明类问题强化模型的长链推理能力。"
+summary: "面向黎曼猜想相关数学推理的 8K 监督微调数据集，强化模型在高级数论问题上的证明与推导能力。"
 why_it_matters: null
 tags: []
 language: "zh-CN"
-briefing_ids: ["code-2026-12-29", "code-2026-12-30", "code-2026-12-31"]
+briefing_ids: ["code-2026-12-29", "code-2026-12-30", "code-2026-12-31", "code-2027-01-01"]
 ---

@@ -9,11 +9,11 @@ source:
   external_id: "firecrawl/firecrawl"
 authors: []
 source_published_at: null
-retrieved_at: "2026-12-31T03:45:44.718339+08:00"
+retrieved_at: "2027-01-01T03:45:02.842276+08:00"
 published_at: "2026-11-20T03:45:36.560503+08:00"
-summary: "为 Agent 提供网页抓取与知识接入能力，并整合 Alexandria 知识库以扩展智能体的外部知识来源。"
+summary: "firecrawl：面向 Agent 的知识基础设施，将智能体连接到网页与 Alexandria 知识库以增强其知识获取与推理能力。"
 why_it_matters: null
-tags: []
+tags: ["Agent", "知识库", "网页抓取"]
 language: "zh-CN"
-briefing_ids: ["code-2026-12-31"]
+briefing_ids: ["code-2026-12-31", "code-2027-01-01"]
 ---

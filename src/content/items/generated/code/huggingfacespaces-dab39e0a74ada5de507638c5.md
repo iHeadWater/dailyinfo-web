@@ -9,11 +9,11 @@ source:
   external_id: "OpenEvals/local-llm-leaderboard"
 authors: []
 source_published_at: null
-retrieved_at: "2026-12-31T03:46:01.613684+08:00"
+retrieved_at: "2027-01-01T03:45:21.275458+08:00"
 published_at: "2026-12-24T03:45:32.099253+08:00"
-summary: "静态展示本地大模型评测排行榜，汇总多模型基准成绩以直观比较本地推理能力。"
+summary: "提供本地大语言模型的能力对比与排行榜，帮助用户在本地部署场景中快速选型。"
 why_it_matters: null
 tags: []
 language: "zh-CN"
-briefing_ids: ["code-2026-12-26", "code-2026-12-27", "code-2026-12-28", "code-2026-12-29", "code-2026-12-30", "code-2026-12-31"]
+briefing_ids: ["code-2026-12-26", "code-2026-12-27", "code-2026-12-28", "code-2026-12-29", "code-2026-12-30", "code-2026-12-31", "code-2027-01-01"]
 ---

@@ -9,11 +9,11 @@ source:
   external_id: "opendatalab/MinerU"
 authors: []
 source_published_at: null
-retrieved_at: "2026-12-31T03:45:44.718339+08:00"
+retrieved_at: "2027-01-01T03:45:02.842276+08:00"
 published_at: "2026-12-27T03:45:33.559291+08:00"
-summary: "将 PDF、Office 等复杂文档高质量转换为 LLM 可用的 Markdown/JSON，服务 Agentic 工作流。"
+summary: "MinerU：将 PDF、Office 等复杂文档转换为 LLM 可直接使用的 Markdown/JSON，为 Agent 工作流提供高质量数据。"
 why_it_matters: null
-tags: []
+tags: ["LLM", "文档解析"]
 language: "zh-CN"
-briefing_ids: ["code-2026-12-27", "code-2026-12-28", "code-2026-12-29", "code-2026-12-31"]
+briefing_ids: ["code-2026-12-27", "code-2026-12-28", "code-2026-12-29", "code-2026-12-31", "code-2027-01-01"]
 ---

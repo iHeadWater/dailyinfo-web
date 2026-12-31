@@ -9,11 +9,11 @@ source:
   external_id: "physicsdolphin/nv-uefi-unlocker"
 authors: []
 source_published_at: null
-retrieved_at: "2026-12-31T03:45:44.718339+08:00"
+retrieved_at: "2027-01-01T03:45:02.842276+08:00"
 published_at: "2026-12-31T03:46:05.902675+08:00"
-summary: "基于 Rust 的 UEFI 预驱动 NVIDIA GPU 解锁工具，可实现 Resizable BAR、GPC/TPC 解禁等，兼容 Windows/Linux/Hackintosh 等多 EFI 平台。"
+summary: "nv-uefi-unlocker：基于 Rust 的 UEFI 预驱动 NVIDIA GPU 解锁器，可解锁 SS、ReBAR、GPC/TPC 等，兼容 Windows/Linux/Hackintosh 等 EFI 启动系统并验证于多数 RTX 20/30/40 与 GTX 16 系列。"
 why_it_matters: null
-tags: []
+tags: ["GPU解锁", "Rust", "UEFI"]
 language: "zh-CN"
-briefing_ids: ["code-2026-12-31"]
+briefing_ids: ["code-2026-12-31", "code-2027-01-01"]
 ---

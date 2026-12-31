@@ -9,11 +9,11 @@ source:
   external_id: "TelegramMessenger/TinyASR"
 authors: []
 source_published_at: null
-retrieved_at: "2026-12-31T03:45:50.031115+08:00"
+retrieved_at: "2027-01-01T03:45:07.384282+08:00"
 published_at: "2026-12-28T03:45:25.242557+08:00"
-summary: "面向端侧与低延迟场景的轻量级自动语音识别模型，以极小体积实现高可用实时转写，社区热度远超同类的下载量表现。"
+summary: "Telegram 推出的超轻量端侧语音识别模型，以极小体积实现低延迟、可本地部署的实时转写。"
 why_it_matters: null
 tags: []
 language: "zh-CN"
-briefing_ids: ["code-2026-12-28", "code-2026-12-29", "code-2026-12-30", "code-2026-12-31"]
+briefing_ids: ["code-2026-12-28", "code-2026-12-29", "code-2026-12-30", "code-2026-12-31", "code-2027-01-01"]
 ---

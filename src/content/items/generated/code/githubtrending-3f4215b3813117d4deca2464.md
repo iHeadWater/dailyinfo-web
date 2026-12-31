@@ -9,11 +9,11 @@ source:
   external_id: "0x0funky/agent-sprite-forge"
 authors: []
 source_published_at: null
-retrieved_at: "2026-12-31T03:45:44.718339+08:00"
+retrieved_at: "2027-01-01T03:45:02.842276+08:00"
 published_at: "2026-12-26T03:46:34.691434+08:00"
-summary: "将自然语言需求直接转成 2D 游戏美术资产（角色、动作、地图）乃至可在浏览器中试玩的完整游戏。"
+summary: "agent-sprite-forge：Agent 技能可将自然语言请求转化为 2D 游戏美术（角色、动作、地图），并进一步生成可在浏览器直接游玩的完整游戏。"
 why_it_matters: null
-tags: []
+tags: ["2D游戏", "AI生成", "Agent"]
 language: "zh-CN"
-briefing_ids: ["code-2026-12-26", "code-2026-12-27", "code-2026-12-28", "code-2026-12-29", "code-2026-12-30", "code-2026-12-31"]
+briefing_ids: ["code-2026-12-26", "code-2026-12-27", "code-2026-12-28", "code-2026-12-29", "code-2026-12-30", "code-2026-12-31", "code-2027-01-01"]
 ---
