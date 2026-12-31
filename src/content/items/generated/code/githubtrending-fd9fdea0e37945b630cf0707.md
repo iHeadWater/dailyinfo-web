@@ -15,5 +15,5 @@ summary: "用AI构建的个人新闻雷达，帮助用户降噪并提取高价�
 why_it_matters: null
 tags: ["AI", "信息过滤", "新闻聚合"]
 language: "zh-CN"
-briefing_ids: ["code-2026-12-25", "code-2026-12-27", "code-2026-12-28", "code-2026-12-29", "code-2026-12-30"]
+briefing_ids: ["code-2026-12-27", "code-2026-12-28", "code-2026-12-29", "code-2026-12-30"]
 ---

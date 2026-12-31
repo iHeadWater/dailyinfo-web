@@ -15,5 +15,5 @@ summary: "提供 Wan 2.2 14B 图生视频模型的自定义 LoRA 演示，支持
 why_it_matters: null
 tags: []
 language: "zh-CN"
-briefing_ids: ["code-2026-12-25", "code-2026-12-26", "code-2026-12-27", "code-2026-12-28", "code-2026-12-29", "code-2026-12-30", "code-2026-12-31"]
+briefing_ids: ["code-2026-12-26", "code-2026-12-27", "code-2026-12-28", "code-2026-12-29", "code-2026-12-30", "code-2026-12-31"]
 ---

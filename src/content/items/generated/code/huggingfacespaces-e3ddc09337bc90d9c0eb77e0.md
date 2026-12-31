@@ -15,5 +15,5 @@ summary: "MiniMax H3图像生成模型的Gradio演示，支持通过文本提示
 why_it_matters: null
 tags: []
 language: "zh-CN"
-briefing_ids: ["code-2026-12-25", "code-2026-12-26"]
+briefing_ids: ["code-2026-12-26"]
 ---

@@ -15,5 +15,5 @@ summary: "Pydantic 用 Rust 打造的安全 Python 沙箱，专为运行 AI 生�
 why_it_matters: null
 tags: ["AI 安全", "Python", "Rust", "沙箱"]
 language: "zh-CN"
-briefing_ids: ["code-2026-12-25", "code-2026-12-26"]
+briefing_ids: ["code-2026-12-26"]
 ---

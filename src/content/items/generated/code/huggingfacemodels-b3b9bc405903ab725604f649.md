@@ -15,5 +15,5 @@ summary: "422B总参数、24B激活参数的NemoChonk Flash稀疏MoE预览版，
 why_it_matters: null
 tags: []
 language: "zh-CN"
-briefing_ids: ["code-2026-12-25", "code-2026-12-26"]
+briefing_ids: ["code-2026-12-26"]
 ---

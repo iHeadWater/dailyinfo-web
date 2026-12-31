@@ -15,5 +15,5 @@ summary: "从任意电脑或手机远程控制 Claude Code、Codex 等编程 Age
 why_it_matters: null
 tags: ["AI 编程", "TypeScript", "跨设备", "远程控制"]
 language: "zh-CN"
-briefing_ids: ["code-2026-12-25", "code-2026-12-26"]
+briefing_ids: ["code-2026-12-26"]
 ---

@@ -15,5 +15,5 @@ summary: "Meta 的 ActionMeshV2 三维生成演示，统一几何建模与运动
 why_it_matters: null
 tags: []
 language: "zh-CN"
-briefing_ids: ["code-2026-12-25", "code-2026-12-26", "code-2026-12-27", "code-2026-12-28", "code-2026-12-29"]
+briefing_ids: ["code-2026-12-26", "code-2026-12-27", "code-2026-12-28", "code-2026-12-29"]
 ---

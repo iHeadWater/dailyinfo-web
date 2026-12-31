@@ -15,5 +15,5 @@ summary: "Muse-Glimmer 1.5 30B官方GGUF量化版，便于在本地运行图文�
 why_it_matters: null
 tags: []
 language: "zh-CN"
-briefing_ids: ["code-2026-12-25", "code-2026-12-26"]
+briefing_ids: ["code-2026-12-26"]
 ---
