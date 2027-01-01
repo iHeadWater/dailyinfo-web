@@ -9,11 +9,11 @@ source:
   external_id: "codepawl/simready-glb"
 authors: []
 source_published_at: null
-retrieved_at: "2027-01-01T03:45:15.083287+08:00"
+retrieved_at: "2027-01-02T03:45:17.872488+08:00"
 published_at: "2026-11-02T03:45:47.779777+08:00"
-summary: "将 SimReady 资产以 GLB 格式打包发布，便于在仿真、数字孪生与机器人训练管线中直接加载和复用。"
+summary: "以 GLB 格式提供的 SimReady 资产集合，便于在 Web 与实时仿真环境中加载带物理语义的 3D 模型。"
 why_it_matters: null
 tags: []
 language: "zh-CN"
-briefing_ids: ["code-2027-01-01"]
+briefing_ids: ["code-2027-01-01", "code-2027-01-02"]
 ---

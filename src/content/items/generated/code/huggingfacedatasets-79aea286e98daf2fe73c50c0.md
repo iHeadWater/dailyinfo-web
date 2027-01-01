@@ -9,11 +9,11 @@ source:
   external_id: "bones-studio/seed"
 authors: []
 source_published_at: null
-retrieved_at: "2027-01-01T03:45:15.083287+08:00"
+retrieved_at: "2027-01-02T03:45:17.872488+08:00"
 published_at: "2026-11-18T03:45:52.649993+08:00"
-summary: "面向 3D 角色骨骼与动画生成的种子级资源，支撑可控角色创建与动作生产流程。"
+summary: "bones-studio 的 SEED 种子项目，提供轻量可复用的基础资源，便于快速启动模型训练与内容生成流程。"
 why_it_matters: null
 tags: []
 language: "zh-CN"
-briefing_ids: ["code-2026-12-31", "code-2027-01-01"]
+briefing_ids: ["code-2026-12-31", "code-2027-01-01", "code-2027-01-02"]
 ---

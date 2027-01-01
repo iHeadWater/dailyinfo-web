@@ -9,11 +9,11 @@ source:
   external_id: "FermionResearch/Neutrino-2"
 authors: []
 source_published_at: null
-retrieved_at: "2027-01-01T03:45:07.384282+08:00"
+retrieved_at: "2027-01-02T03:45:10.646806+08:00"
 published_at: "2026-12-26T03:46:34.691434+08:00"
-summary: "Neutrino-2 面向高吞吐、低成本推理的新一代文本生成模型，强调生成效率与部署经济性。"
+summary: "FermionResearch 的文本生成模型，主打高效推理与轻量部署，在中小规模参数下兼顾生成质量与吞吐。"
 why_it_matters: null
 tags: []
 language: "zh-CN"
-briefing_ids: ["code-2026-12-27", "code-2026-12-28", "code-2026-12-29", "code-2026-12-30", "code-2026-12-31", "code-2027-01-01"]
+briefing_ids: ["code-2026-12-27", "code-2026-12-28", "code-2026-12-29", "code-2026-12-30", "code-2026-12-31", "code-2027-01-01", "code-2027-01-02"]
 ---

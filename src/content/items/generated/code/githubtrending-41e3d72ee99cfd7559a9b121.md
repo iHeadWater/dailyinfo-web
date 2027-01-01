@@ -9,11 +9,11 @@ source:
   external_id: "soxoj/maigret"
 authors: []
 source_published_at: null
-retrieved_at: "2027-01-01T03:45:02.842276+08:00"
+retrieved_at: "2027-01-02T03:45:03.684957+08:00"
 published_at: "2027-01-01T03:45:27.661120+08:00"
-summary: "maigret：通过用户名在 3 万个网站上聚合公开信息，快速生成人物档案的 OSINT 工具。"
+summary: "OSINT 情报工具，可根据用户名在 3 万个网站上聚合收集目标人物的档案信息。"
 why_it_matters: null
-tags: ["OSINT", "信息检索"]
+tags: []
 language: "zh-CN"
-briefing_ids: ["code-2027-01-01"]
+briefing_ids: ["code-2027-01-01", "code-2027-01-02"]
 ---

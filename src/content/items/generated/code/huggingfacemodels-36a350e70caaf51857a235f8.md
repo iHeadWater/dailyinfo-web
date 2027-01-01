@@ -9,11 +9,11 @@ source:
   external_id: "Qwen/Qwen4-35B-A3B"
 authors: []
 source_published_at: null
-retrieved_at: "2027-01-01T03:45:07.384282+08:00"
+retrieved_at: "2027-01-02T03:45:10.646806+08:00"
 published_at: "2026-12-05T03:45:58.990836+08:00"
-summary: "Qwen4-35B-A3B 采用 MoE 架构（35B 总参、3B 激活），在保持多模态理解能力的同时大幅降低推理开销。"
+summary: "通义千问第四代 MoE 多模态模型，35B 总参数仅激活 3B，以稀疏架构实现高性价比的图文理解与复杂推理。"
 why_it_matters: null
 tags: []
 language: "zh-CN"
-briefing_ids: ["code-2026-12-27", "code-2026-12-28", "code-2026-12-29", "code-2026-12-30", "code-2026-12-31", "code-2027-01-01"]
+briefing_ids: ["code-2026-12-27", "code-2026-12-28", "code-2026-12-29", "code-2026-12-30", "code-2026-12-31", "code-2027-01-01", "code-2027-01-02"]
 ---

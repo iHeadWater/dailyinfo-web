@@ -9,11 +9,11 @@ source:
   external_id: "mattpocock/skills"
 authors: []
 source_published_at: null
-retrieved_at: "2027-01-01T03:45:02.842276+08:00"
+retrieved_at: "2027-01-02T03:45:03.684957+08:00"
 published_at: "2026-10-01T03:54:36.918831+08:00"
-summary: "mattpocock/skills：面向“真正的工程师”的 Agent 技能集合，直接来自作者 .agents 目录，可即插即用。"
+summary: "作者从自己 .agents 目录直接开源的“真正工程师”技能（skills）合集，为 AI 编码代理提供可复用的工程实践能力包。"
 why_it_matters: null
-tags: ["Agent", "技能库"]
+tags: []
 language: "zh-CN"
-briefing_ids: ["code-2026-12-30", "code-2026-12-31", "code-2027-01-01"]
+briefing_ids: ["code-2026-12-30", "code-2026-12-31", "code-2027-01-01", "code-2027-01-02"]
 ---

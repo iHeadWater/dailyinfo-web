@@ -9,11 +9,11 @@ source:
   external_id: "Lightricks/LTX-2.5"
 authors: []
 source_published_at: null
-retrieved_at: "2027-01-01T03:45:07.384282+08:00"
+retrieved_at: "2027-01-02T03:45:10.646806+08:00"
 published_at: "2026-10-01T08:19:18.900600+08:00"
-summary: "LTX-2.5 图生视频模型，主打高质量运动生成与强可控的镜头/风格编辑。"
+summary: "Lightricks 的图像转视频模型，可从单张静态图生成高保真、时序连贯的动态视频，以 1.8 万点赞成为热度最高的视频生成项目之一。"
 why_it_matters: null
 tags: []
 language: "zh-CN"
-briefing_ids: ["code-2026-12-27", "code-2026-12-28", "code-2026-12-29", "code-2026-12-30", "code-2026-12-31", "code-2027-01-01"]
+briefing_ids: ["code-2026-12-27", "code-2026-12-28", "code-2026-12-29", "code-2026-12-30", "code-2026-12-31", "code-2027-01-01", "code-2027-01-02"]
 ---

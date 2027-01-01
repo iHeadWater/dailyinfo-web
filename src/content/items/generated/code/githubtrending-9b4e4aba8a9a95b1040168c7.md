@@ -9,11 +9,11 @@ source:
   external_id: "KeygraphHQ/shannon"
 authors: []
 source_published_at: null
-retrieved_at: "2027-01-01T03:45:02.842276+08:00"
+retrieved_at: "2027-01-02T03:45:03.684957+08:00"
 published_at: "2026-12-14T03:45:33.508304+08:00"
-summary: "shannon：AI 渗透测试工具，通过分析 Web 应用与 API 源码识别攻击面并执行真实漏洞利用，在生产前证明安全风险。"
+summary: "面向 Web 应用与 API 的 AI 渗透测试器，自动分析源码、识别攻击向量并执行真实利用，在进入生产前证明漏洞存在。"
 why_it_matters: null
-tags: ["AI安全", "渗透测试"]
+tags: []
 language: "zh-CN"
-briefing_ids: ["code-2027-01-01"]
+briefing_ids: ["code-2027-01-01", "code-2027-01-02"]
 ---
