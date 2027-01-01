@@ -15,5 +15,5 @@ summary: "网络安全攻防评测基准，提供多场景任务与环境，系�
 why_it_matters: null
 tags: []
 language: "zh-CN"
-briefing_ids: ["code-2026-12-26", "code-2026-12-27", "code-2026-12-28", "code-2026-12-29", "code-2026-12-30", "code-2026-12-31", "code-2027-01-01"]
+briefing_ids: ["code-2026-12-27", "code-2026-12-28", "code-2026-12-29", "code-2026-12-30", "code-2026-12-31", "code-2027-01-01"]
 ---

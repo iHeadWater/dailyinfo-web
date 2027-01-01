@@ -15,5 +15,5 @@ summary: "面向终端操作的智能体运行框架，以可复现的 CLI 环�
 why_it_matters: null
 tags: []
 language: "zh-CN"
-briefing_ids: ["code-2026-12-26", "code-2026-12-27", "code-2026-12-28", "code-2026-12-29", "code-2026-12-30", "code-2026-12-31"]
+briefing_ids: ["code-2026-12-27", "code-2026-12-28", "code-2026-12-29", "code-2026-12-30", "code-2026-12-31"]
 ---

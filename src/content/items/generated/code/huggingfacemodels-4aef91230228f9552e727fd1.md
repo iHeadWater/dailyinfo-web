@@ -15,5 +15,5 @@ summary: "腾讯 Hy4.1-flash 高效多模态模型，主打快速响应与低成
 why_it_matters: null
 tags: []
 language: "zh-CN"
-briefing_ids: ["code-2026-12-26", "code-2026-12-27", "code-2026-12-28", "code-2026-12-29", "code-2026-12-30", "code-2026-12-31", "code-2027-01-01"]
+briefing_ids: ["code-2026-12-27", "code-2026-12-28", "code-2026-12-29", "code-2026-12-30", "code-2026-12-31", "code-2027-01-01"]
 ---

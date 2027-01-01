@@ -15,5 +15,5 @@ summary: "LTX-2.5 图生视频模型，主打高质量运动生成与强可控�
 why_it_matters: null
 tags: []
 language: "zh-CN"
-briefing_ids: ["code-2026-12-26", "code-2026-12-27", "code-2026-12-28", "code-2026-12-29", "code-2026-12-30", "code-2026-12-31", "code-2027-01-01"]
+briefing_ids: ["code-2026-12-27", "code-2026-12-28", "code-2026-12-29", "code-2026-12-30", "code-2026-12-31", "code-2027-01-01"]
 ---

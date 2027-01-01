@@ -14,5 +14,5 @@ summary: "SKAO面向全球招聘媒体宣传专员、产品保障工程师和中
 why_it_matters: null
 tags: ["其他"]
 language: "zh-CN"
-briefing_ids: ["funding-2026-12-26", "funding-2026-12-27", "funding-2026-12-28", "funding-2026-12-29", "funding-2026-12-30", "funding-2026-12-31", "funding-2027-01-01"]
+briefing_ids: ["funding-2026-12-27", "funding-2026-12-28", "funding-2026-12-29", "funding-2026-12-30", "funding-2026-12-31", "funding-2027-01-01"]
 ---

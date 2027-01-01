@@ -15,5 +15,5 @@ summary: "Gemini 官方 Demo 构建与复现所需的技能、提示词和脚本
 why_it_matters: null
 tags: ["Gemini", "示例工程"]
 language: "zh-CN"
-briefing_ids: ["code-2026-12-26", "code-2026-12-27", "code-2026-12-28"]
+briefing_ids: ["code-2026-12-27", "code-2026-12-28"]
 ---

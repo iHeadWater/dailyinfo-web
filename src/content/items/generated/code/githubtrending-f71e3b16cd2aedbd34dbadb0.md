@@ -15,5 +15,5 @@ summary: "将任意网站逆向工程为带类型定义的 API 客户端，兼�
 why_it_matters: null
 tags: ["API逆向", "类型客户端", "编码代理"]
 language: "zh-CN"
-briefing_ids: ["code-2026-12-26", "code-2026-12-27"]
+briefing_ids: ["code-2026-12-27"]
 ---

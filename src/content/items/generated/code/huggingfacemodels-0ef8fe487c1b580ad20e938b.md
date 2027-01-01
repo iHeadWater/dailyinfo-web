@@ -15,5 +15,5 @@ summary: "DataifyResearch Minimax-h3 Singularity V3图像转视频模型，主�
 why_it_matters: null
 tags: []
 language: "zh-CN"
-briefing_ids: ["code-2026-12-26", "code-2026-12-27"]
+briefing_ids: ["code-2026-12-27"]
 ---

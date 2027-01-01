@@ -15,5 +15,5 @@ summary: "agent-sprite-forge：Agent 技能可将自然语言请求转化为 2D 
 why_it_matters: null
 tags: ["2D游戏", "AI生成", "Agent"]
 language: "zh-CN"
-briefing_ids: ["code-2026-12-26", "code-2026-12-27", "code-2026-12-28", "code-2026-12-29", "code-2026-12-30", "code-2026-12-31", "code-2027-01-01"]
+briefing_ids: ["code-2026-12-27", "code-2026-12-28", "code-2026-12-29", "code-2026-12-30", "code-2026-12-31", "code-2027-01-01"]
 ---
