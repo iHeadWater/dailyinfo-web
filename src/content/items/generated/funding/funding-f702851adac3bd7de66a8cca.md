@@ -14,5 +14,5 @@ summary: "依托单位需按要求在线制定并报送国家自然科学基金�
 why_it_matters: null
 tags: ["其他"]
 language: "zh-CN"
-briefing_ids: ["funding-2027-01-01"]
+briefing_ids: ["funding-2027-01-01", "funding-2027-01-02"]
 ---
